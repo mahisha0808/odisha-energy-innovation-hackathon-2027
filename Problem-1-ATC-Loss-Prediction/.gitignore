@@ -1,0 +1,14 @@
+data/
+saved_models/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.cbm
+*.pkl
+*.joblib
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
